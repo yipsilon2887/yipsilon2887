@@ -6,11 +6,11 @@ I’m a master’s student in the Department of Interdisciplinary Information St
 
 ## Current research
 
-### Online shopping under information overload
+### Online purchase decisions in complex shopping environments
 
-How do people choose a laptop that fits their needs and budget when there’s too much information to compare? I designed an experiment to test how information load and a comparison checklist affect that choice.
+Who is more likely to choose a laptop that doesn’t fit their needs and budget, and can guidance before shopping help them? I designed a 2 × 2 experiment that varies the shopping environment and whether people receive a comparison checklist and a short comprehension check first.
 
-I built the shopping site with Next.js and TypeScript, connected it to Qualtrics and Supabase, and ran several rounds of data collection. I checked browsing logs against survey responses and purchase records before analyzing the data in Python. I’m now writing up the study.
+I built the shopping site with Next.js and TypeScript, connected it to Qualtrics and Supabase, and ran several rounds of data collection. I checked browsing logs against survey responses and purchase records before analyzing the data in Python. With the main analysis done, I’m turning to individual differences and preparing a manuscript.
 
 ### Online discussion dynamics and measurement bias
 
